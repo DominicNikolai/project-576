@@ -2,9 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const slideshow = document.querySelector('.kenburns-slideshow');
   const slides = Array.from(slideshow?.children || []);
   const totalSlides = slides.length;
-
   if (totalSlides === 0) return;
-
   const SLIDE_INTERVAL_MS = 12000;
   const OPACITY_DURATION = 3;
   const SWAP_FACTOR = 0.6;
